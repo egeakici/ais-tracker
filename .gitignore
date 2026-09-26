@@ -1,0 +1,68 @@
+# --- Secrets / local config ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+
+# --- AI assistant / local tool state ---
+.claude/
+.agents/
+prompts/
+
+# --- Captured AIS data and generated outputs (never publish raw feed data) ---
+data/
+exports/
+maps/
+*.csv
+*.parquet
+*.feather
+*.geojson
+*.html
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.bak
+*.sql.gz
+pg_data/
+postgres_data/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tmp/
+dist/
+build/
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Coverage ---
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
